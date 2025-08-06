@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montez&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <img src="images/Untitled (4).png" alt="Bookstore Logo" width="100" height="100">
+        <h1>Welcome to My Bookstore</h1>
+    </header>
+    <main>
+        <section id="form-section">
+      <h2>Add a New Book</h2>
+      <form id="book-form">
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="text" id="author" placeholder="Author" required />
+        <input type="text" id="publisher" placeholder="Publisher" required />
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <section id="books-section">
+      <h2>Available Books</h2>
+      <div id="books-container"></div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
